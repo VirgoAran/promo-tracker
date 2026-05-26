@@ -1,0 +1,55 @@
+// Dados dos 5 grandes supermercados
+export const supermarkets = [
+  {
+    id: 'sonda',
+    name: 'Sonda',
+    shortName: 'Sonda',
+    color: '#e63946',
+    bgColor: 'rgba(230, 57, 70, 0.15)',
+    textColor: '#ff6b7a',
+    logo: '🔴',
+    description: 'Sonda Supermercados',
+  },
+  {
+    id: 'extra',
+    name: 'Extra',
+    shortName: 'Extra',
+    color: '#f4a261',
+    bgColor: 'rgba(244, 162, 97, 0.15)',
+    textColor: '#f4a261',
+    logo: '🟡',
+    description: 'Extra Supermercados',
+  },
+  {
+    id: 'carrefour',
+    name: 'Carrefour',
+    shortName: 'Carref.',
+    color: '#2a9d8f',
+    bgColor: 'rgba(42, 157, 143, 0.15)',
+    textColor: '#2dd4bf',
+    logo: '🔵',
+    description: 'Carrefour Hipermercados',
+  },
+  {
+    id: 'nagumo',
+    name: 'Nagumo',
+    shortName: 'Nagumo',
+    color: '#e76f51',
+    bgColor: 'rgba(231, 111, 81, 0.15)',
+    textColor: '#fb923c',
+    logo: '🟠',
+    description: 'Nagumo Supermercados',
+  },
+  {
+    id: 'assai',
+    name: 'Assaí',
+    shortName: 'Assaí',
+    color: '#264653',
+    bgColor: 'rgba(38, 70, 83, 0.15)',
+    textColor: '#67e8f9',
+    logo: '🟢',
+    description: 'Assaí Atacadista',
+  },
+];
+
+export const getSupermarketById = (id) => supermarkets.find(s => s.id === id);
